@@ -1,0 +1,13 @@
+{
+  "n_evaluated": 393,
+  "threshold": -0.6,
+  "TP": 9,
+  "TN": 196,
+  "FP": 1,
+  "FN": 187,
+  "TPR": 0.0459,
+  "FPR": 0.0051,
+  "ROC_AUC": 0.748,
+  "target_tpr_met": false,
+  "target_fpr_met": true
+}
